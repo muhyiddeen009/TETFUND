@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Environment variables (keeps Supabase & OpenAI keys private)
+.env
+.env.*
+
+# Uploaded harvest photos (keeps uploads folder structure without committing user images)
+user_login/public/uploads/*
+!user_login/public/uploads/.gitkeep
+
+# Logs & OS files
+npm-debug.log*
+.DS_Store
+Thumbs.db
